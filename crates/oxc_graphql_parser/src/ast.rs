@@ -706,23 +706,23 @@ const _: () = {
     assert!(size_of::<IntValue>() == 8);
     assert!(size_of::<FloatValue>() == 8);
 
-    assert!(size_of::<Definition>() == 16);
+    assert!(size_of::<Definition>() == 8);
     assert!(size_of::<OperationDefinition>() == 80);
     assert!(size_of::<FragmentDefinition>() == 88);
 
     assert!(size_of::<SelectionSet>() == 24);
-    assert!(size_of::<Selection>() == 16);
+    assert!(size_of::<Selection>() == 8);
     assert!(size_of::<Field>() == 80);
     assert!(size_of::<InlineFragment>() == 56);
 
-    assert!(size_of::<Value>() == 16);
-    assert!(size_of::<Argument>() == 32);
-    assert!(size_of::<ObjectField>() == 32);
+    assert!(size_of::<Value>() == 12);
+    assert!(size_of::<Argument>() == 28);
+    assert!(size_of::<ObjectField>() == 28);
     assert!(size_of::<Directive>() == 40);
-    assert!(size_of::<Type>() == 16);
+    assert!(size_of::<Type>() == 12);
 
     assert!(size_of::<FieldDefinition>() == 80);
-    assert!(size_of::<InputValueDefinition>() == 80);
-    assert!(size_of::<VariableDefinition>() == 88);
+    assert!(size_of::<InputValueDefinition>() == 72);
+    assert!(size_of::<VariableDefinition>() == 80);
     assert!(size_of::<EnumValueDefinition>() == 40);
 };
